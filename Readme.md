@@ -1,19 +1,21 @@
 # Checklist Parser
 
-This project is intended to be a Parser for Topps/Panini Checklists of their sports products, with a majority focus on Soccer.
+An experimental TypeScript parser for Topps and Panini sports card checklists, focused on soccer. See [example.ts](example.ts) for a working example.
 
-Currently in Early Phase, but have a working example, `example.ts`, which can be run by `npx tsx example.ts`.
+## Run the example
 
-So far I have only tested with a single checklist, [2024-25 Topps UEFA Club Competitions](https://www.topps.com/pages/topps-uefa-club-competitions) & [2023-24 Topps Euro Chrome](https://www.topps.com/pages/topps-chrome-uefa-euro).
+With Node.js and pnpm installed, run these commands from the repository root.
 
-## Getting Started
-
-```bash
-nvm use lts/iron
-npm i -g pnpm # or check website for other install methods
+```sh
 pnpm install
-pnpm test
-
-# Run example
 npx tsx example.ts
 ```
+
+Run `pnpm test` to execute the test suite.
+
+## Tested checklists
+
+Coverage is limited to two Topps checklists. Other layouts may need adjustments.
+
+- [2024–25 Topps UEFA Club Competitions](https://www.topps.com/pages/topps-uefa-club-competitions)
+- [2023–24 Topps Euro Chrome](https://www.topps.com/pages/topps-chrome-uefa-euro)
